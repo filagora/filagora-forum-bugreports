@@ -68,6 +68,8 @@ Add the staff screen to your panel:
 Extend through documented contracts, events and registries. Anything not documented
 is `@internal`.
 
+Step-by-step guides: [report bugs from your own pages](docs/report-bugs-from-your-own-pages.md) and [hide resolved threads and tell people about changes](docs/hide-resolved-threads-and-notify.md).
+
 ## Testing
 
 ```bash
